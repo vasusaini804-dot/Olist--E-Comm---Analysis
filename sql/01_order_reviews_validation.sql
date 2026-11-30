@@ -1,1 +1,3 @@
-
+-- Result: Positive 77.07%, Negative 14.69%, Neutral 8.24%
+-- Result: Average rating 4.09
+-- Result: 3-star count is 8,179 (the earlier 8,178 was a copy error)
