@@ -30,13 +30,13 @@ SQL (PostgreSQL) and Power BI analysis of Olist Brazilian e-commerce dataset.
 # Progress so far
 All numbers use delivered orders only.
 
-Step 1: Repeat rate
+### Step 1: Repeat rate
 • Counted customers by customer_unique_id.
 • Found 93,358 customers in total: 2,801 repeat (about 3%) and 90,557 one-time.
 • Built the customer_labels CTE. It joins orders to customers on customer_id, groups by customer_unique_id, and labels each customer repeat if they have more than one order, otherwise one_time.
 • Checked the label counts against the earlier numbers: 2,801 + 90,557 = 93,358, so no customer was lost or counted twice.
 
-Step 2: Category comparison (repeat vs one-time buyers)
+### Step 2: Category comparison (repeat vs one-time buyers)
 • Added two more CTEs on top of customer_labels: label_totals (total items per group) and category_counts (items per label and product category).
 • Total items bought: 7,213 for repeat buyers and 102,984 for one-time buyers.
 • Calculated pct_of_group, each category's share of its own group's items, so the two groups of very different size can be compared fairly.
@@ -50,10 +50,18 @@ Step 2: Category comparison (repeat vs one-time buyers)
 - Repeat buyers: 5,921 orders, average order value 123.00.
 - Finding: repeat buyers spend slightly less per order than one-time buyers (about 11% lower).
 
+  ### Step 4: Region comparison
+
+- Compared the top 5 states by share of customers in each group (repeat vs one-time).
+- Both groups have the same top 5 states in the same order: SP, RJ, MG, RS, PR.
+- Repeat buyers: SP 43.31%, RJ 13.96%, MG 11.60%, RS 5.64%, PR 5.07%.
+- One-time buyers: SP 41.88%, RJ 12.72%, MG 11.79%, RS 5.53%, PR 5.11%.
+- Finding: region does not separate the two groups much. The biggest gap is SP, 43.31% vs 41.88%.
+
 
 # Next steps    
 
-2.  Region: compare where the two groups live.
+
 3.  First experience: delivery delay and review score vs second purchase.
 4.  Power BI dashboard.
 5.  Final write-up with recommendations.
