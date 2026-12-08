@@ -5,7 +5,7 @@ SQL (PostgreSQL) and Power BI analysis of Olist Brazilian e-commerce dataset.
 
 
 # Main question :
-# Why do so few Olist customers buy a second time, and what could the company do about it?
+### Why do so few Olist customers buy a second time, and what could the company do about it?
 
 
 # Sub-questions
