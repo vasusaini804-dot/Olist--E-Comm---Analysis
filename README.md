@@ -58,10 +58,15 @@ All numbers use delivered orders only.
 - One-time buyers: SP 41.88%, RJ 12.72%, MG 11.79%, RS 5.53%, PR 5.11%.
 - Finding: region does not separate the two groups much. The biggest gap is SP, 43.31% vs 41.88%.
 
+  ### Step 5: First experience (delivery delay and review score)
+
+- Compared delivery timing and review scores for repeat vs one-time buyers (delivered orders only).
+- Delivery: both groups received orders earlier than the estimated date on average. Repeat: 12.65 days early, 6.98% late. One-time: 11.83 days early, 8.19% late.
+- Reviews: repeat buyers gave 4.22 on average (11.40% scored 1 or 2). One-time buyers gave 4.15 on average (12.86% scored 1 or 2).
+- Finding: one-time buyers had slightly more late deliveries and slightly more low scores, but the gaps are small (about 1 to 1.5 percentage points). A bad first experience may play a small part, but it does not explain the low repeat rate on its own.
+
 
 # Next steps    
 
-
-3.  First experience: delivery delay and review score vs second purchase.
 4.  Power BI dashboard.
 5.  Final write-up with recommendations.
